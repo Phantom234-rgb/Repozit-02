@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b171d">
+  <meta name="description" content="Автомойка «Чистый Блеск» на Автозаводской улице в Москве. Открыты ежедневно с 08:00 до 22:00. Запишитесь онлайн или по телефону.">
+  <title>Чистый Блеск — автомойка в Москве</title>
+  <link rel="icon" href="Imagis/avatar.jpg" type="image/jpeg">
+  <link rel="preload" href="Imagis/cinematic-wash.jpg" as="image">
+  <link rel="stylesheet" href="style.css?v=15">
+  <script src="script.js?v=15" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Чистый Блеск, главная">
+        <img class="brand-mark" src="Imagis/avatar.jpg" width="48" height="48" alt="">
+        <span><strong>Чистый Блеск</strong><small>Автомойка</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="Основная навигация">
+        <a href="#result">Процесс мойки</a>
+        <a href="#request">Онлайн-запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="button button-outline header-phone" href="tel:+79991234567" aria-label="Позвонить по номеру +7 (999) 123-45-67">
+        <span class="icon icon-phone" aria-hidden="true"></span>
+        <span class="header-phone-number">+7 (999) 123-45-67</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="icon icon-pin" aria-hidden="true"></span>Автомойка на Автозаводской</p>
+          <h1 id="hero-title">Чистота,<br><span>которую видно.</span></h1>
+          <p class="hero-description">Бережно моем кузов, сушим без разводов и возвращаем автомобилю блеск.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#request">Записаться на мойку</a>
+            <a class="button button-outline" href="#result">Смотреть мойку</a>
+          </div>
+          <div class="hero-hours">
+            <span class="icon icon-clock" aria-hidden="true"></span>
+            <span class="hours-status" id="hoursStatus">Ежедневно</span>
+            <strong>08:00–22:00</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="benefits shell" id="benefits" aria-label="Преимущества автомойки">
+      <ul class="benefits-grid">
+        <li class="benefit-card">
+          <span class="feature-icon"><span class="icon icon-bolt" aria-hidden="true"></span></span>
+          <div><h2>20–30 минут</h2><p>Среднее время мойки</p></div>
+        </li>
+        <li class="benefit-card">
+          <span class="feature-icon"><span class="icon icon-shield" aria-hidden="true"></span></span>
+          <div><h2>Бережно к кузову</h2><p>Безопасные для покрытия составы</p></div>
+        </li>
+        <li class="benefit-card">
+          <span class="feature-icon"><span class="icon icon-sparkle" aria-hidden="true"></span></span>
+          <div><h2>Финиш без разводов</h2><p>Полировка и аккуратная сушка</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wash-demo shell" id="result" aria-labelledby="result-title">
+      <div class="wash-demo-heading">
+        <h2 id="result-title">Как проходит <span>мойка</span></h2>
+      </div>
+      <figure class="wash-film">
+        <video id="washVideo" controls muted playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="Imagis/wash-film-poster.jpg?v=4" aria-label="Видео процесса мойки автомобиля">
+          <source src="Imagis/wash-film.mp4?v=4" type="video/mp4">
+          <a href="Imagis/wash-film.mp4?v=4">Открыть видео мойки</a>
+        </video>
+        <div class="wash-player" hidden>
+          <div class="wash-screen" role="img" aria-label="Белый автомобиль во время мойки">
+            <img src="Imagis/wash-film-poster.jpg?v=4" width="1280" height="720" alt="">
+            <canvas width="1280" height="720" aria-hidden="true" hidden></canvas>
+          </div>
+          <div class="wash-toolbar" role="group" aria-label="Управление видео">
+            <button type="button" class="wash-play">Воспроизвести</button>
+            <input class="wash-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Перемотка видео" disabled>
+            <span class="wash-time" aria-hidden="true">0:00</span>
+            <button type="button" class="wash-sound">Включить звук</button>
+            <button type="button" class="wash-fullscreen" hidden>На весь экран</button>
+          </div>
+          <p class="wash-error" role="status" hidden>Не удалось запустить плеер. <a href="Imagis/wash-film.mp4?v=4">Открыть видео</a></p>
+        </div>
+      </figure>
+    </section>
+    <section class="booking shell" id="request" aria-labelledby="request-title">
+      <div class="booking-panel">
+        <div class="booking-copy">
+          <h2 id="request-title">Запишитесь<br> на мойку</h2>
+          <p>Выберите удобный день. В рабочие часы администратор свяжется с вами в течение 10 минут, чтобы согласовать время.</p>
+          <div class="booking-offer">
+            <strong>−10%</strong>
+            <span>На первую мойку</span>
+          </div>
+          <a class="booking-phone" href="tel:+79991234567"><span class="icon icon-phone" aria-hidden="true"></span>Позвонить для консультации</a>
+        </div>
+        <form class="booking-form" id="requestForm" method="post">
+          <div class="form-field">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" placeholder="Иван" autocomplete="name" required minlength="2">
+          </div>
+          <div class="form-field">
+            <label for="phone">Номер телефона</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" autocomplete="tel" required>
+          </div>
+          <div class="form-field">
+            <label for="date">Желаемая дата</label>
+            <input type="date" id="date" name="date" required>
+            <div class="date-shortcuts" role="group" aria-label="Быстрый выбор даты" hidden>
+              <button type="button" class="choice-button" data-date-offset="0" aria-pressed="false">Сегодня</button>
+              <button type="button" class="choice-button" data-date-offset="1" aria-pressed="false">Завтра</button>
+            </div>
+          </div>
+          <button type="submit" class="button button-primary form-submit" disabled>
+            <span class="button-label">Отправить заявку</span>
+          </button>
+          <p class="form-status" id="statusMsg" role="status" aria-live="polite" aria-atomic="true"></p>
+          <noscript><p class="form-status" data-state="error">Для записи позвоните нам по номеру <a href="tel:+79991234567">+7 (999) 123-45-67</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+    <section class="contacts shell" id="contacts" aria-labelledby="contacts-title">
+      <div class="contacts-heading"><h2 id="contacts-title">Как нас найти</h2></div>
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <span class="feature-icon"><span class="icon icon-pin" aria-hidden="true"></span></span>
+          <address class="contact-address">Автозаводская ул., 15<span>Москва</span></address>
+          <a class="button button-primary contact-map" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2015">Открыть в Яндекс Картах</a>
+        </div>
+        <div class="contact-photo" aria-hidden="true"></div>
+      </div>
+      <ul class="contact-grid">
+        <li class="contact-item">
+          <span class="feature-icon"><span class="icon icon-clock" aria-hidden="true"></span></span>
+          <div><h3>Режим работы</h3><p>Ежедневно, 08:00–22:00</p></div>
+        </li>
+        <li class="contact-item">
+          <span class="feature-icon"><span class="icon icon-phone" aria-hidden="true"></span></span>
+          <div><h3>Телефон</h3><a href="tel:+79991234567">+7 (999) 123-45-67</a></div>
+        </li>
+        <li class="contact-item">
+          <span class="feature-icon"><span class="icon icon-mail" aria-hidden="true"></span></span>
+          <div><h3>Почта</h3><a href="mailto:info@chistiyblesk.ru">info@chistiyblesk.ru</a></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#top" aria-label="Чистый Блеск, в начало страницы">
+        <img class="brand-mark" src="Imagis/avatar.jpg" width="48" height="48" alt="">
+        <span><strong>Чистый Блеск</strong><small>Автомойка</small></span>
+      </a>
+      <p>© Автомойка «Чистый Блеск»</p>
+      <a class="button button-outline" href="#top">Наверх</a>
+    </div>
+  </footer>
+  <div class="quick-booking" hidden>
+    <a class="button button-outline" href="tel:+79991234567" aria-label="Позвонить в автомойку"><span class="icon icon-phone" aria-hidden="true"></span></a>
+    <a class="button button-primary" href="#request">Записаться на мойку</a>
+  </div>
+</body>
+</html>
